@@ -1,84 +1,143 @@
-<a href="https://github.com/codehashira23">
-  <img
-    alt="Divyansh Jaiswal"
-    src="./assets/github-banner.jpg"
-    width="100%"
-  />
-</a>
+<div align="center">
 
-[![Visits Badge](https://komarev.com/ghpvc/?username=codehashira23&label=Profile%20views&color=red&style=for-the-badge)](https://github.com/codehashira23)
-<span>
-<a href="https://www.linkedin.com/in/divyansh-jaiswal-4a3a6b342" target="_blank"><img alt="LinkedIn" align="right" width="40" src="./assets/linkedin.svg" /></a>
-&#8287;&#8287;
-<a href="https://github.com/codehashira23" target="_blank"><img alt="Github" align="right" width="40" src="./assets/github.svg" /></a>
-</span>
+# Hi, I'm Divyansh Jaiswal 👋
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+### Full-Stack Developer · Agentic AI Builder
 
-# Hi there, I'm Divyansh Jaiswal 👋
+**Final-year B.Tech CSE student at IIIT Vadodara (Class of 2027)**  
+Building production-minded web products and AI systems — from APIs and databases to agent workflows and evaluation.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-divyanshjaiswal.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://divyanshjaiswal.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshjaiswal23)
+[![Resume](https://img.shields.io/badge/Resume-View-16A34A?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1sMo5wUX2HQkicBp4YaS8zTWa1WbucMQ8/view?usp=drivesdk)
+[![LeetCode](https://img.shields.io/badge/LeetCode-codehashira23-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/codehashira23/)
+[![Email](https://img.shields.io/badge/Email-divyanshjaiswal314%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyanshjaiswal314@gmail.com)
 
-<h3>🎓 Student at IIIT Vadodara | 💻 Aspiring Web Developer | DSA | 🚀 Tech Enthusiast</h3>
+📍 India · Open to relocation · **Seeking a 4–6 month SDE / AI Engineering internship from January 2027**
 
-[![Portfolio](https://img.shields.io/badge/To_Infinite-Portfolio?style=for-the-badge&logo=globe&label=Portfolio&link=https%3A%2F%2Fme.toinfinite.dev%2F)]()
-[![Download Resume](https://img.shields.io/badge/resume-Divyansh_Jaiswal:_Frontend_developer-green?style=for-the-badge)]()
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art developer working late at a retro computer desk" width="100%" />
 
+<sub>Pixel art by Kirokaze · GIF via the “creative dev” template by <a href="https://github.com/himanshu201031">@himanshu201031</a> on GitSkins</sub>
 
-- 🔭 I'm currently working on **improving my web development skills and dsa**
+</div>
 
-- 👨‍💻 All of my projects are available at [GitHub](https://github.com/codehashira23)
+---
 
--   🔰 Learning Nest.js and microservices
--   🔭 Looking for new opportunity
-- 📫 How to reach me **divyanshjaiswal314@gmail.com**
+## 🚀 Featured Projects
+
+### 🛰️ [Agent5G](https://github.com/codehashira23/Agentic-5g) — Agentic AI for 5G Advanced
+
+A closed-loop, multi-agent platform that observes a simulated 5G core, reasons over telemetry with an LLM, and safely acts to self-heal and optimize the network.
+
+- **9 simulated 5G core network functions** with KPIs, faults, events, and topology
+- LangGraph **observe → reason → plan → act → verify** agent loop
+- Safety policy engine validating every autonomous action before execution
+- **11 REST routers + live WebSocket** and a **13-page** Next.js operations console
+- **575 passing tests** and a deterministic offline replay mode for reproducible demos
+
+`Next.js` · `TypeScript` · `FastAPI` · `Python` · `LangGraph` · `WebSockets`
+
+**[Source code →](https://github.com/codehashira23/Agentic-5g)**
 
 <br/>
 
-<img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="20"> &ensp; <b> Things I code with</b>
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br>
+### 📚 [ExamPortal](https://github.com/codehashira23/examportal) — Online Examination Platform
 
-<p align="left">
-<a href="#" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a>
-<!-- <a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/postman/postman-icon.svg" alt="postman" width="42" height="42" /></a> -->
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="vscode" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/vercel/vercel-icon.svg" alt="vercel" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="react" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/nextjs/nextjs-icon.svg" alt="next" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind css" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/nodejs/nodejs-icon.svg" alt="nodejs" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/expressjs/expressjs-icon.svg" alt="expressjs" width="42" height="42" /></a>
-<a href="#" target="_blank"><img src="https://www.vectorlogo.zone/logos/mongodb/mongodb-icon.svg" alt="mongodb" width="42" height="42" /></a>
+A role-based examination system used by **50+ users**, built for students, teachers, and administrators.
 
+- Separate student, teacher, and admin workflows with role-based access control
+- Timed exams with auto-save, instant results, and progress tracking
+- Exam creation, question management, and result reporting dashboards
+- **20+ REST API endpoints** with a responsive Next.js interface
 
+`Next.js` · `TypeScript` · `MongoDB` · `Tailwind CSS` · `REST APIs` · `Vercel`
 
-</p>
+**[Live demo →](https://examportal-self.vercel.app)** · **[Source code →](https://github.com/codehashira23/examportal)**
 
-<h2>📊 GitHub Stats</h2>
+---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=codehashira23&show_icons=true&locale=en&theme=radical" alt="codehashira23" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=codehashira23&theme=radical" alt="codehashira23" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=codehashira23&show_icons=true&locale=en&layout=compact&theme=radical" alt="codehashira23" /></p>
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=codehashira23&theme=radical" alt="codehashira23" /></a></p>
+## 💼 Experience
 
+**Freelance SDE Intern — Xelron AI** · Feb–Mar 2026
 
+- Evaluated **100+ LLM-generated math and problem solutions** using an LLM-as-a-Judge workflow
+- Built adversarial and edge-case tests to surface model failures
+- Helped standardize evaluation criteria for more consistent, reliable reviews
 
+---
 
-<!--END_SECTION:waka-->
+## 🧰 Tech Stack
 
-## Connect with me:
+<div align="center">
 
-[![mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=divyanshjaiswal314@gmail.com)
-[![linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshjaiswal23)
-<!-- [![facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/divyanshjaiswal23) -->
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<!--START_SECTION:activity-->
+**Frontend**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-[website]: https://toinfinite.dev
-[linkedin]: https://www.linkedin.com/in/divyanshjaiswal23
+**Backend & Data**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**AI & Tools**  
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![LLM APIs](https://img.shields.io/badge/LLM_APIs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+
+</div>
+
+---
+
+## 🔨 More Builds
+
+| Project | What it does |
+|---|---|
+| [FEDSEG-APP](https://github.com/codehashira23/FEDSEG-APP) | Federated-learning based segmentation app, deployed on Hugging Face |
+| [Video-to-Notes Automation](https://github.com/codehashira23/video-to-notes-automation) | Converts long-form lecture videos into structured PDF notes |
+| [OS CPU Scheduling Simulator](https://github.com/codehashira23/os-cpu-scheduling-simulator) | Interactive simulator for CPU scheduling algorithms and performance |
+| [Telegram Downloader](https://github.com/codehashira23/tg-downloader-telethon) | High-speed Telegram media downloader built with Telethon |
+
+---
+
+## 🌱 Currently Building Toward
+
+- Production RAG systems with retrieval evaluation
+- PostgreSQL, Redis, and background job queues
+- More reliable agentic systems: evals, observability, and guardrails
+- DSA speed and system-design depth for SDE interviews
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=codehashira23&show_icons=true&hide_border=true&theme=tokyonight" alt="Divyansh Jaiswal's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=codehashira23&layout=compact&hide_border=true&theme=tokyonight" alt="Divyansh Jaiswal's most used languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's build something useful.
+
+I'm interested in **full-stack engineering, AI products, and agentic systems** — and in teams that ship, measure, and iterate.
+
+**[Portfolio](https://divyanshjaiswal.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/divyanshjaiswal23)** · **[Email me](mailto:divyanshjaiswal314@gmail.com)**
+
+</div>
