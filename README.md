@@ -17,7 +17,7 @@ Building production-minded web products and AI systems — from APIs and databas
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Pixel-art developer working late at a retro computer desk" width="100%" />
 
-<sub>Pixel art by Kirokaze · GIF via the “creative dev” template by <a href="https://github.com/himanshu201031">@himanshu201031</a> on GitSkins</sub>
+<!-- Pixel art by Kirokaze · GIF via the "creative dev" template by @himanshu201031 on GitSkins -->
 
 </div>
 
