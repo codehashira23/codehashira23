@@ -9,7 +9,7 @@ Building production-minded web products and AI systems — from APIs and databas
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-divyanshjaiswal.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://divyanshjaiswal.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshjaiswal23)
-[![Resume](https://img.shields.io/badge/Resume-View-16A34A?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1sMo5wUX2HQkicBp4YaS8zTWa1WbucMQ8/view?usp=drivesdk)
+[![CV](https://img.shields.io/badge/CV-divyanshjaiswal.cv-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white)](https://divyanshjaiswal.cv)
 [![LeetCode](https://img.shields.io/badge/LeetCode-codehashira23-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/codehashira23/)
 [![Email](https://img.shields.io/badge/Email-divyanshjaiswal314%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyanshjaiswal314@gmail.com)
 
@@ -138,6 +138,6 @@ A role-based examination system used by **50+ users**, built for students, teach
 
 I'm interested in **full-stack engineering, AI products, and agentic systems** — and in teams that ship, measure, and iterate.
 
-**[Portfolio](https://divyanshjaiswal.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/divyanshjaiswal23)** · **[Email me](mailto:divyanshjaiswal314@gmail.com)**
+**[Portfolio](https://divyanshjaiswal.vercel.app/)** · **[CV](https://divyanshjaiswal.cv)** · **[LinkedIn](https://www.linkedin.com/in/divyanshjaiswal23)** · **[Email me](mailto:divyanshjaiswal314@gmail.com)**
 
 </div>
